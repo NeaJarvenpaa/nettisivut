@@ -12,6 +12,8 @@
 
     <link rel="stylesheet" href="css/style.css">
 
+    <link rel="icon" href="kuvat/icon.svg" type="image/svg+xml">
+
 </head>
 
 <body>
@@ -38,7 +40,20 @@
 
     <div class="punainenviiva"></div>
 
-    <img src="kuvat/Banneri.png" class="banneri" alt="Blackline Detailing">
+    <section class="banneri">
+
+        <picture class="banneri-img">
+
+            <source type="image/avif "
+                srcset="kuvat/BLD/Banneri-1280-527.avif 1280w, kuvat/BLD/Banneri-1920-791.avif 1920w" sizes="100vw">
+            <source type="image/webp "
+                srcset="kuvat/BLD/Banneri-1280-527.webp 1280w, kuvat/BLD/Banneri-1920-791.webp 1920w" sizes="100vw">
+            <img src="kuvat/BLD/Banneri-1920-791.jpg" alt="Teksti Blackline Detailing ja kaksi autoa" width="1920"
+                height="791" fetchpriority="high">
+
+        </picture>
+
+    </section>
 
 
 
@@ -67,22 +82,49 @@
                     asiakkaan tarpeiden ja toiveiden mukaan. Ottamalla meihin yhteyttä yhteydenottolomakkeen kautta,
                     saamme räätälöityä juuri Sinulle ja Sinun autollesi sopivan palvelun.</p>
 
+                <p>
+                    Käytämme laadukkaita tuotteita ja huolellisia työmenetelmiä varmistaaksemme parhaan mahdollisen
+                    lopputuloksen.
+                    Jokainen ajoneuvo käsitellään yksilöllisesti asiakkaan tarpeiden mukaan.
+                </p>
+
+                <ul>
+                    <li>Laadukkaat autonhoitotuotteet</li>
+                    <li>Huolellinen työnjälki</li>
+                    <li>Yksilöllinen palvelu</li>
+                    <li>Kilpailukykyinen hinnoittelu</li>
+                </ul>
+
+            </section>
+
+            <section>
+
+                <h2>Palvelumme yhdellä silmäyksellä</h2>
+
+                <ul>
+
+                    <li>Sisäpuhdistukset</li>
+                    <li>Ulkopesut</li>
+                    <li>Maalipinnan vahaus</li>
+                    <li>Maalipinnan myllytys</li>
+                    <li>Ikkunoiden tummennukset</li>
+                    <li>Chrome Delete -teippaukset</li>
+
+                </ul>
+
             </section>
 
         </article>
 
         <aside>
 
+            <h2>Yhteystiedot</h2>
+
             <ul>
 
-                <h2>Yhteystiedot</h2>
-
                 <li>Kuntatie 1, 86100 Pyhäjoki</li>
-
                 <li>Avoinna arkisin 8-16 sekä sopimuksen mukaan</li>
-
                 <li>+358404123123</li>
-
                 <li>blackline.detailing@gmail.com</li>
 
             </ul>
@@ -90,6 +132,32 @@
         </aside>
 
     </main>
+
+    <section class="videot">
+
+        <h2>Ihaile työnjälkeämme videoilta</h2>
+
+        <div class="videorivi">
+
+            <video controls preload="metadata" muted>
+                <source src="videot/video1.mp4" type="video/mp4">
+                Selain ei tue videon toistoa.
+            </video>
+
+            <video controls preload="metadata" muted>
+                <source src="videot/video2.mp4" type="video/mp4">
+                Selain ei tue videon toistoa.
+            </video>
+
+            <video controls preload="metadata" muted>
+                <source src="videot/video3.mp4" type="video/mp4">
+                Selain ei tue videon toistoa.
+            </video>
+
+        </div>
+
+    </section>
+
 
     <div class="punainenviiva"></div>
 
