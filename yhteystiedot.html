@@ -18,7 +18,7 @@
 
 <body>
 
-    <header>
+    <header id="alku">
 
         <h1>Blackline Detailing</h1>
 
@@ -48,9 +48,69 @@
 
             <p>Ota meihin yhteyttä, kun haluat varata ajan autonhoitoon tai kysyä lisää palveluistamme.</p>
 
-            <p>Meille voit soittaa, laittaa sähköpostia tai täyttää suoraan yhteydenottolomakkeen täältä.</p>
+            <p>Meille voit soittaa, laittaa sähköpostia tai täyttää yhteydenottolomakkeen alapuolelta.</p>
 
-            <!--TÄHÄN YLÄPUOLELLE LOMAKKEESEEN LINKKKI-->
+
+            <section class="lomake">
+
+                <h2>Yhteydenottolomake</h2>
+                <p>Tähdellä (*) merkityt kentät ovat pakollisia.</p>
+
+                <form action="#" method="post">
+
+                    <div class="kentta">
+                        <label for="nimi">Koko nimi <span class="pakollinen">*</span></label>
+                        <input type="text" id="nimi" name="kokonimi" placeholder="Etunimi Sukunimi" autocomplete="name"
+                            maxlength="100" required>
+                    </div>
+
+                    <div class="kentta">
+                        <label for="sposti">Sähköposti <span class="pakollinen">*</span></label>
+                        <input type="email" id="sposti" name="sposti" placeholder="etunimi.sukunimi@domain.com"
+                            autocomplete="email" maxlength="100" required>
+                    </div>
+
+                    <div class="kentta">
+                        <label for="puh">Puhelinnumero</label>
+                        <input type="tel" id="puh" name="puh" placeholder="+35840123456" autocomplete="puh">
+                    </div>
+
+                    <div class="kentta">
+                        <label for="palvelu">Palvelu <span class="pakollinen">*</span></label>
+                        <select id="palvelu" name="palvelu">
+                            <option value="#">Valitse palvelu</option>
+                            <optgroup label="Palvelut">
+                                <option>Auton sisäpuhdistus</option>
+                                <option>Auton ulkopuhdistus</option>
+                                <option>Auton vahaus</option>
+                                <option>Auton myllytys</option>
+                                <option>Ikkunoiden tummennus</option>
+                                <option>Chrome Delete -teippaukset</option>
+                            </optgroup>
+                            <option>Muu asia</option>
+                        </select>
+                    </div>
+
+                    <div class="kentta">
+                        <label for="lisätiedot">Lisätiedot</label>
+                        <textarea id="lisatiedot" name="lisatiedot" rows="3"
+                            placeholder="Esim. auton merkki ja malli, tummennettavat ikkunat, penkkien materiaali tai muut toiveet."></textarea>
+                    </div>
+
+                    <div class="kentta">
+                        <label for="viesti">Kirjoita viesti</label>
+                        <textarea id="viesti" name="viesti" rows="6"
+                            placeholder="Kirjoita viestisi tähän..."></textarea>
+                    </div>
+
+                    <div class="painikkeet">
+                        <button type="submit">Lähetä viesti</button>
+                        <button type="reset" class="tyhjenna">Tyhjennä</button>
+                    </div>
+
+                </form>
+
+            </section>
 
             <section>
 
@@ -83,6 +143,8 @@
         <p>&copy;Nea Järvenpää 2026</p>
 
     </footer>
+
+    <a class="takaisin-ylos" href="#alku">&uarr;</a>
 
 </body>
 

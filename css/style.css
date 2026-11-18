@@ -57,7 +57,7 @@ footer {
 
 p,
 li {
-    color: rgb(155, 154, 144);
+    color: darkgray;
     font-family: "Montserrat", sans-serif;
 }
 
@@ -220,4 +220,127 @@ h3 {
 
 .galleria img:hover {
     transform: scale(1.15);
+}
+
+/*NUOLI YLÖS*/
+.takaisin-ylos {
+    position: fixed;
+    right: 22px;
+    bottom: 22px;
+    z-index: 200;
+
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    background-color: rgb(0, 0, 3);
+    color: darkgray;
+    border-radius: 50%;
+    font-size: 2rem;
+    text-decoration: none;
+    box-shadow: 0 5px 12px rgb(2, 2, 31);
+}
+
+.takaisin-ylos:hover,
+takaisin-ylos:focus {
+    background-color: rgb(231, 34, 46);
+}
+
+/*TAULUKKO*/
+table {
+    width: 100%;
+    background-color: rgb(0, 0, 3);
+    border-collapse: collapse;
+    border: 3px solid rgb(231, 34, 46);
+    font-family: "Montserrat", sans-serif;
+}
+
+th,
+td {
+    border: 3px solid rgb(231, 34, 46);
+    padding: 10px;
+    text-align: left;
+    background-color: rgb(0, 0, 3);
+    color: darkgray;
+}
+
+thead {
+    font-family: "Ysabeau SC", sans-serif;
+    font-size: 1.3rem;
+}
+
+/*YHTEYDENOTTOLOMAKE*/
+.lomake {
+    background-color: rgb(0, 0, 3);
+    padding: 25px;
+    border-radius: 20px;
+    margin-top: 30px;
+    font-family: "Montserrat", sans-serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: darkgray;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 2px solid rgb(60, 60, 80);
+    background-color: rgb(15, 15, 25);
+    color: darkgray;
+    font-family: "Montserrat", sans-serif;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: rgb(231, 34, 46);
+}
+
+.kentta {
+    margin-bottom: 20px;
+}
+
+.pakollinen {
+    color: rgb(231, 34, 46);
+}
+
+.painikkeet {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: "Montserrat", sans-serif;
+    background-color: rgb(180, 25, 35);
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: rgb(231, 34, 46);
+}
+
+.tyhjenna {
+    background-color: rgb(40, 40, 60);
+}
+
+.tyhjenna:hover {
+    background-color: rgb(60, 60, 80);
 }
