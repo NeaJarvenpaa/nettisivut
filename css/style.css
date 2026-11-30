@@ -445,4 +445,10 @@ button:hover {
         display: flex;
     }
 
+    .kuvabox {
+        width: 100%;
+        max-width: 250px;
+        height: 210px;
+    }
+
 }
