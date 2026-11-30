@@ -24,6 +24,12 @@
 
     </header>
 
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="hamppari">
+        ☰
+    </label>
+
     <nav class="navi">
 
         <a href="index.html">Etusivu</a>
@@ -50,7 +56,6 @@
 
             <p>Meille voit soittaa, laittaa sähköpostia tai täyttää yhteydenottolomakkeen alapuolelta.</p>
 
-
             <section class="lomake">
 
                 <h2>Yhteydenottolomake</h2>
@@ -72,13 +77,13 @@
 
                     <div class="kentta">
                         <label for="puh">Puhelinnumero</label>
-                        <input type="tel" id="puh" name="puh" placeholder="+35840123456" autocomplete="puh">
+                        <input type="tel" id="puh" name="puh" placeholder="+35840123456" autocomplete="tel">
                     </div>
 
                     <div class="kentta">
                         <label for="palvelu">Palvelu <span class="pakollinen">*</span></label>
-                        <select id="palvelu" name="palvelu">
-                            <option value="#">Valitse palvelu</option>
+                        <select id="palvelu" name="palvelu" required>
+                            <option value="" selected disabled>Valitse palvelu</option>
                             <optgroup label="Palvelut">
                                 <option>Auton sisäpuhdistus</option>
                                 <option>Auton ulkopuhdistus</option>
@@ -92,7 +97,7 @@
                     </div>
 
                     <div class="kentta">
-                        <label for="lisätiedot">Lisätiedot</label>
+                        <label for="lisatiedot">Lisätiedot</label>
                         <textarea id="lisatiedot" name="lisatiedot" rows="3"
                             placeholder="Esim. auton merkki ja malli, tummennettavat ikkunat, penkkien materiaali tai muut toiveet."></textarea>
                     </div>

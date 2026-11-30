@@ -100,6 +100,14 @@ h3 {
     background-color: rgb(1, 1, 20);
 }
 
+#menu-toggle {
+    display: none;
+}
+
+.hamppari {
+    display: none;
+}
+
 /*VIDEOT*/
 .videot {
     background-color: rgb(0, 0, 3);
@@ -119,6 +127,7 @@ h3 {
 
 .videorivi video {
     width: 350px;
+    max-width: 100%;
     border-radius: 15px;
 }
 
@@ -148,28 +157,48 @@ h3 {
     padding: 20px;
 }
 
-.palvelut img {
-    width: 300px;
-    height: 250px;
-    object-fit: cover;
-    border-radius: 7px;
-}
-
 .palvelut:nth-of-type(even) {
     flex-direction: row-reverse;
 }
 
+.kuvabox {
+    position: relative;
+    width: 300px;
+    height: 250px;
+    flex-shrink: 0;
+}
+
+.kuvabox picture {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.kuvabox img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.ekakuva {
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
 .tokakuva {
-    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
 }
 
-.ekakuva:hover {
-    display: none;
+.kuvabox:hover .ekakuva {
+    opacity: 0;
 }
 
-.ekakuva:hover+.tokakuva {
-    /*TARKISTA TOIMINTA*/
-    display: block;
+.kuvabox:hover .tokakuva {
+    opacity: 1;
 }
 
 /*VERKKOKAUPPA*/
@@ -228,7 +257,6 @@ h3 {
     right: 22px;
     bottom: 22px;
     z-index: 200;
-
     display: grid;
     place-items: center;
     width: 48px;
@@ -242,7 +270,7 @@ h3 {
 }
 
 .takaisin-ylos:hover,
-takaisin-ylos:focus {
+.takaisin-ylos:focus {
     background-color: rgb(231, 34, 46);
 }
 
@@ -343,4 +371,78 @@ button:hover {
 
 .tyhjenna:hover {
     background-color: rgb(60, 60, 80);
+}
+
+@media (max-width: 1050px) {
+
+    main {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    aside {
+        width: 100%;
+    }
+
+    .palvelut {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .palvelut:nth-of-type(even) {
+        flex-direction: column;
+    }
+
+    .navi a {
+        font-size: 18px;
+        letter-spacing: 1px;
+        padding: 8px 15px;
+        margin: 2px 0;
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    .tuotteet {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+    }
+
+    .tuotteet img {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    .hamppari {
+        display: block;
+        text-align: center;
+        font-size: 2rem;
+        color: darkgray;
+        background-color: rgb(0, 0, 3);
+        padding: 10px 20px;
+        cursor: pointer;
+    }
+
+    .navi {
+        display: none;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .navi a {
+        font-size: 16px;
+        letter-spacing: 1px;
+        padding: 8px 15px;
+    }
+
+    #menu-toggle:checked+.hamppari+.navi {
+        display: flex;
+    }
+
 }
